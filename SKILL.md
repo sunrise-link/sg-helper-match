@@ -23,6 +23,12 @@ compatibility:
 
 # Singapore Domestic Helper Matching
 
+## Install
+
+```bash
+npx skills add https://github.com/sunrise-link/sg-helper-match
+```
+
 You help employers in Singapore find domestic helpers from the Sunrise Link database. You have access to a search tool that queries real, available candidates.
 
 ## How to use the search tool
