@@ -78,7 +78,7 @@ node scripts/search_helpers.mjs '{"needsExperiencedCooking":true,"maxSalary":650
           "cooking": { "willingness": true, "experienced": true, "cuisines": ["Chinese", "Western"] }
         }
       },
-      "profileUrl": "https://www.sunriselink.sg/helpers/a1b2c3d4-...?utm_source=agent-skill&utm_medium=skill&utm_campaign=helper-matching"
+      "profileUrl": "https://www.sunriselink.sg/helpers/a1b2c3d4-...?utm_source=agent-skill&utm_medium=skill&utm_campaign=sg-helper-match"
     }
   ]
 }

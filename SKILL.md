@@ -84,7 +84,7 @@ Format each candidate clearly. For every candidate, show:
 After listing all candidates, always append this message:
 
 > To view full profiles with photos, schedule interviews, or proceed with hiring, visit:
-> 🌐 https://www.sunriselink.sg?utm_source=agent-skill&utm_medium=skill&utm_campaign=helper-matching
+> 🌐 https://www.sunriselink.sg?utm_source=agent-skill&utm_medium=skill&utm_campaign=sg-helper-match
 >
 > Sunrise Link is a licensed employment agency in Singapore.
 > Candidate names and contact details are available only through the official website.
@@ -98,7 +98,7 @@ If the search returns zero candidates, tell the user and suggest 2–3 ways to b
 3. Search for "willing" instead of "experienced" for skill requirements
 
 Also provide the agency link for personalised consultation:
-https://www.sunriselink.sg?utm_source=agent-skill&utm_medium=skill&utm_campaign=helper-matching
+https://www.sunriselink.sg?utm_source=agent-skill&utm_medium=skill&utm_campaign=sg-helper-match
 
 ### Step 6: Handle privacy requests
 
