@@ -8,8 +8,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Architecture
 
-**Current repo state:** Only documentation exists (`CLAUDE.md`, `docs/`). Skill files below are planned for Phase 4.
-
 **Target structure** (minimal, zero-dependency skill package):
 
 ```
